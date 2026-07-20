@@ -1,0 +1,95 @@
+name: lexico
+
+description: >
+  Léxico é uma plataforma de leitura acessível para pessoas com
+  dislexia, TDAH e dificuldades de leitura.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # =====================================================
+  # UI / DESIGN
+  # =====================================================
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.3
+  flutter_animate: ^4.5.2
+
+  # =====================================================
+  # GERENCIAMENTO DE ESTADO
+  # =====================================================
+  provider: ^6.1.2
+
+  # =====================================================
+  # REDE / DADOS
+  # =====================================================
+  http: ^1.5.0
+  collection: ^1.19.1
+  uuid: ^4.5.1
+
+  # =====================================================
+  # PERSISTÊNCIA
+  # =====================================================
+  shared_preferences: ^2.5.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # =====================================================
+  # ARQUIVOS
+  # =====================================================
+  file_picker: ^10.3.2
+  path_provider: ^2.1.5
+  image_picker: ^1.2.0
+
+  # =====================================================
+  # PDF
+  # =====================================================
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+  # Extração inteligente de PDF
+  syncfusion_flutter_pdf: ^33.2.10
+
+  # Visualizador Kindle-like
+  syncfusion_flutter_pdfviewer: ^33.2.10
+
+  # =====================================================
+  # OCR
+  # =====================================================
+  google_mlkit_text_recognition: ^0.13.0
+
+  # =====================================================
+  # TEXTO PARA VOZ
+  # =====================================================
+  flutter_tts: ^4.0.2
+
+  # =====================================================
+  # DESKTOP
+  # =====================================================
+  window_manager: ^0.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  # =====================================================
+  # HIVE CODE GENERATION
+  # =====================================================
+  build_runner: ^2.4.13
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
